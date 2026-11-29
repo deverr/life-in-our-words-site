@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Life in Our Words · 人生之书</title>
+<meta name="description" content="A grandparent tells a memory in their own language; the family checks the words; the storyteller approves every page of the book that comes out.">
+<meta property="og:title" content="Life in Our Words · 人生之书">
+<meta property="og:description" content="Spoken family memories, turned into a book the storyteller approves page by page.">
+<meta property="og:image" content="images/book-page.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@500&text=%E4%BA%BA%E7%94%9F%E4%B9%8B%E4%B9%A6%E4%B8%80%E4%BA%8C%E4%B8%89%E5%9B%9B%E4%BA%94&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="masthead">
+  <div class="title-row">
+    <h1>Life in Our Words</h1>
+    <span class="seal" aria-hidden="true"><span>人生</span><span>之书</span></span>
+  </div>
+  <p class="pitch">A grandparent tells a memory in their own language, the family checks the words, and the storyteller approves every page of the book that comes out.</p>
+  <p class="actions">
+    <a class="button" href="https://life-in-our-words-production.up.railway.app">Open the app</a>
+    <a class="quiet" href="#video">Watch the two-minute demo</a>
+  </p>
+  <p class="note">No microphone? The app opens a fictional sample memoir in one tap.</p>
+</header>
+
+<main>
+
+<section id="video" aria-labelledby="video-h">
+  <h2 id="video-h" class="visually-hidden">Demo video</h2>
+  <!-- [ASK ME] replace with the YouTube embed:
+  <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/VIDEO_ID" title="Life in Our Words: two-minute demo" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+  -->
+  <div class="video placeholder"><p class="ask">[ASK ME] YouTube video ID</p></div>
+</section>
+
+<section aria-labelledby="problem-h">
+  <h2 id="problem-h"><span class="num" aria-hidden="true">一</span>The problem</h2>
+  <p>My grandmother’s stories live in ordinary conversations, WeChat voice messages and loose photographs. Turning them into something the family can read takes a relative who listens, types, translates and edits, and by the end the page is often no longer in her voice.</p>
+  <blockquote class="pov">
+    <p>Older storytellers like my grandmother need to tell a story at their own pace, in their own language, and still recognize it as theirs in the finished page, because today the written version depends on a relative who hears, translates and edits it.</p>
+  </blockquote>
+  <p class="ask">[ASK ME] one or two quotes from the people you talked to, with who said them (e.g. “a storyteller, 80s”)</p>
+</section>
+
+<section aria-labelledby="how-h">
+  <h2 id="how-h"><span class="num" aria-hidden="true">二</span>How it works</h2>
+
+  <div class="step">
+    <div class="step-text">
+      <h3>Tell it, then check the words</h3>
+      <p>The storyteller talks; a helper sits beside them. Deepgram turns each recording into text, and the family corrects it against the audio. The original recording is never replaced, and the machine’s transcript is kept apart from the family’s corrections.</p>
+    </div>
+    <figure class="phone">
+      <img src="images/app-transcript.webp" width="780" height="1792" loading="lazy" alt="Phone screen of a story called Apprentice in Kwun Tong. Part 1 has an audio player, and below it the transcript: I came to Hong Kong from Shantou in 1958. I was nineteen and had one rattan suitcase. A checkbox reads: I checked this against the recording.">
+    </figure>
+  </div>
+
+  <div class="step">
+    <div class="step-text">
+      <h3>A draft that shows where every line came from</h3>
+      <p>One tap asks the language model for a draft. It turns spoken, looping speech into readable paragraphs, and each paragraph has to name the recording it came from. A paragraph with no source is dropped; a number that is not in the source is flagged.</p>
+      <p>Only the storyteller can approve a draft. Change any of the transcripts behind it and the approval is withdrawn.</p>
+    </div>
+    <figure class="phone">
+      <img src="images/app-draft.webp" width="780" height="1796" loading="lazy" alt="Phone screen of the story draft. A red outlined label reads Approved by the storyteller. Part 1 and Part 2 are paragraphs in a serif typeface, each followed by a button: Based on recording 1, Based on recording 2.">
+    </figure>
+  </div>
+
+  <div class="step">
+    <div class="step-text">
+      <h3>A book, with paintings rather than fake photographs</h3>
+      <p>Approved stories become the chapters of a typeset book. Pictures are quiet abstract paintings made from a family photo or a few typed lines, so no one mistakes them for a record of what happened.</p>
+    </div>
+    <figure class="page">
+      <img src="images/book-page.webp" width="860" height="1199" loading="lazy" alt="A typeset book page in Chinese with a pull quote set large in the middle: on payday the factory’s bank account held only a few hundred dollars. Page number 5.">
+    </figure>
+  </div>
+
+  <div class="plates" role="group" aria-label="Three paintings from the sample memoir">
+    <figure>
+      <img src="images/art-machines.webp" width="720" height="1080" loading="lazy" alt="Abstract painting in grey and beige: moulding machines standing in a row, with a small red spark.">
+      <figcaption>Moulding machines standing in a row</figcaption>
+    </figure>
+    <figure>
+      <img src="images/art-stairs.webp" width="720" height="1080" loading="lazy" alt="Abstract painting: neighbours on the stairs putting petals together.">
+      <figcaption>Neighbours on the stairs, putting petals together</figcaption>
+    </figure>
+    <figure>
+      <img src="images/art-nameplate.webp" width="720" height="1080" loading="lazy" alt="Abstract painting: a brass nameplate kept in a drawer.">
+      <figcaption>The brass nameplate kept in a drawer</figcaption>
+    </figure>
+  </div>
+
+  <p class="model-note"><strong>What the model does that nothing else could:</strong> read long, repetitive, half-finished speech and write it as a page the storyteller still hears as their own, while pointing at the recording behind every paragraph so the family can check it. Without the model, the app is a good recorder and transcript editor; the readable page is the part a family never gets around to.</p>
+</section>
+
+<section aria-labelledby="process-h">
+  <h2 id="process-h"><span class="num" aria-hidden="true">三</span>How it got here</h2>
+  <ol class="timeline">
+    <li>
+      <p class="when">[ASK ME] date</p>
+      <p>A paper sketch of the three screens. <span class="ask">[ASK ME] photo of the sketch, saved as images/sketch.webp</span></p>
+    </li>
+    <li>
+      <p class="when">October</p>
+      <p>The first prototype: one screen each for the storyteller, the helper and the book.</p>
+      <figure class="wide">
+        <img src="images/process-prototype-oct.webp" width="1400" height="668" loading="lazy" alt="Three phone screens in green and cream. The first asks what you want to talk about today, with a recording waveform; the second suggests a follow-up question for the helper; the third shows a draft book page with a line drawing of a house.">
+      </figure>
+    </li>
+    <li>
+      <p class="when">[ASK ME] date</p>
+      <p class="ask">[ASK ME] a test that changed something: who tried it, what they did, and what you changed because of it.</p>
+    </li>
+    <li>
+      <p class="when">1 November</p>
+      <p>A polished, gallery-style redesign. The translucent navigation, blue buttons and slogan headline made it read like a generated app rather than a tool for a grandmother, so I stripped them out.</p>
+      <figure class="wide">
+        <img src="images/process-redesign-nov1.webp" width="1280" height="720" loading="lazy" alt="Two phone screens side by side from the November redesign: a large Chinese headline with a blue button, and an English story workspace.">
+      </figure>
+    </li>
+    <li>
+      <p class="when">Late November</p>
+      <p>The version that shipped, shown above: a plain tool in four numbered steps, with the book look kept for the story itself and red used only for the storyteller’s approval.</p>
+    </li>
+  </ol>
+</section>
+
+<section aria-labelledby="built-h">
+  <h2 id="built-h"><span class="num" aria-hidden="true">四</span>How it’s built</h2>
+  <ol class="flow" aria-label="How a story moves through the app">
+    <li>Voice</li>
+    <li>Deepgram transcript</li>
+    <li>Family corrects</li>
+    <li>Model drafts, citing recordings</li>
+    <li class="approve">Storyteller approves</li>
+    <li>Typeset book</li>
+  </ol>
+  <dl class="stack">
+    <dt>App</dt><dd>FastAPI and SQLModel, plain HTML, CSS and JavaScript with no build step, Postgres, Docker on Railway</dd>
+    <dt>New API</dt><dd>Deepgram speech-to-text (Nova-3, with speaker labels), called from the server</dd>
+    <dt>Language model</dt><dd><span class="ask">[ASK ME] which model the live app uses</span></dd>
+    <dt>Pictures</dt><dd>Seedream 5.5 on Volcengine Ark; books typeset with XeLaTeX</dd>
+  </dl>
+  <p>I built it with Claude Code as my coding partner, one slice per branch, through 24 reviewed pull requests and 242 automated tests that never call a live service. A rule file kept the agent honest. One of its first lines:</p>
+  <blockquote class="rule"><p>Never call Deepgram or an LLM on page load, on a timer, or on silence. One user action, one call.</p></blockquote>
+</section>
+
+<section aria-labelledby="about-h">
+  <h2 id="about-h"><span class="num" aria-hidden="true">五</span>About me</h2>
+  <p class="ask">[ASK ME] your name, and one line about yourself</p>
+  <p class="links">
+    <span class="ask">[ASK ME] links: GitHub, LinkedIn, email — and whether the app repo is public</span>
+  </p>
+</section>
+
+</main>
+
+<footer>
+  <p>Stories and pictures on this page come from a fictional sample memoir. The paintings were made with Seedream. Built for E190BO, AI-Amplified Prototyping, Harvey Mudd College, fall 2026.</p>
+</footer>
+
+</body>
+</html>

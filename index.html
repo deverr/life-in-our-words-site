@@ -134,29 +134,74 @@
 
 <section aria-labelledby="built-h">
   <h2 id="built-h"><span class="num" aria-hidden="true">四</span>How it’s built</h2>
-  <ol class="flow" aria-label="How a story moves through the app">
-    <li>Voice</li>
-    <li>Deepgram transcript</li>
-    <li>Family corrects</li>
-    <li>Model drafts, citing recordings</li>
-    <li class="approve">Storyteller approves</li>
-    <li>Typeset book</li>
+  <figure class="pipeline-figure">
+  <ol class="pipeline" aria-label="How a story moves through the app">
+    <li class="stage">
+      <span class="dot" aria-hidden="true">1</span>
+      <p class="who">Storyteller and helper, on a phone</p>
+      <h3>Voice</h3>
+      <p>The storyteller talks in Mandarin, English, German or French, at their own pace. Nothing is recorded until consent is saved for that story, and each recording becomes its own numbered part.</p>
+      <p class="kept"><span>Saved</span> the original audio, never replaced</p>
+    </li>
+    <li class="stage">
+      <span class="dot" aria-hidden="true">2</span>
+      <p class="who">Deepgram Nova-3, called from the server</p>
+      <h3>Deepgram transcript</h3>
+      <p>One tap sends one recording to Deepgram. When two voices are heard, the text is split into one line per speaker, so the helper’s questions and the storyteller’s answers stay apart.</p>
+      <p class="kept"><span>Saved</span> the machine’s text, as <code>transcript_raw</code></p>
+    </li>
+    <li class="loop">
+      <ol class="pipeline">
+        <li class="stage">
+          <span class="dot" aria-hidden="true">3</span>
+          <p class="who">Family helper</p>
+          <h3>Family corrects</h3>
+          <p>A relative listens again and fixes names, places and misheard words, then ticks “I checked this against the recording”. Every edit keeps who made it.</p>
+          <p class="kept"><span>Saved</span> the family’s text, as <code>transcript_text</code>, apart from the machine’s</p>
+        </li>
+        <li class="stage">
+          <span class="dot" aria-hidden="true">4</span>
+          <p class="who">Language model, called from the server</p>
+          <h3>Model drafts, citing recordings</h3>
+          <p>One tap is one model call. The corrected text goes in as quoted data, and the model must return paragraphs that each name the recording they came from. The server drops any paragraph without a real source and flags numbers that are not in it. The family chooses first-person memoir, biography or interview.</p>
+          <p class="kept"><span>Saved</span> the draft, its sources and its token count</p>
+        </li>
+        <li class="stage approve">
+          <span class="dot" aria-hidden="true">5</span>
+          <p class="who">Only the storyteller</p>
+          <h3>Storyteller approves</h3>
+          <p>The storyteller reads the draft beside its sources and approves it. The approval belongs to those exact words: helpers can suggest, but cannot approve.</p>
+          <p class="kept"><span>Saved</span> the approval, tied to the transcript it was made from</p>
+        </li>
+      </ol>
+      <p class="loop-note">Change any transcript after approval and the approval is withdrawn: the story goes back to step 3.</p>
+    </li>
+    <li class="stage">
+      <span class="dot" aria-hidden="true">6</span>
+      <p class="who">The server, with XeLaTeX</p>
+      <h3>Typeset book</h3>
+      <p>Approved stories become chapters: a drop cap, a pull quote copied word for word from the approved text, and quiet paintings placed beside the paragraph they belong to. The book exports only when every chapter is approved.</p>
+      <p class="kept"><span>Saved</span> a PDF the family can print</p>
+    </li>
   </ol>
+  </figure>
   <dl class="stack">
     <dt>App</dt><dd>FastAPI and SQLModel, plain HTML, CSS and JavaScript with no build step, Postgres, Docker on Railway</dd>
     <dt>New API</dt><dd>Deepgram speech-to-text (Nova-3, with speaker labels), called from the server</dd>
     <dt>Language model</dt><dd><span class="ask">[ASK ME] which model the live app uses</span></dd>
     <dt>Pictures</dt><dd>Seedream 5.5 on Volcengine Ark; books typeset with XeLaTeX</dd>
   </dl>
-  <p>I built it with Claude Code as my coding partner, one slice per branch, through 24 reviewed pull requests and 242 automated tests that never call a live service. A rule file kept the agent honest. One of its first lines:</p>
+  <p>I built it with Claude Code as my coding partner, one slice per branch, through 32 merged pull requests and 242 automated tests that never call a live service. A rule file kept the agent honest. One of its first lines:</p>
   <blockquote class="rule"><p>Never call Deepgram or an LLM on page load, on a timer, or on silence. One user action, one call.</p></blockquote>
 </section>
 
 <section aria-labelledby="about-h">
   <h2 id="about-h"><span class="num" aria-hidden="true">五</span>About me</h2>
-  <p class="ask">[ASK ME] your name, and one line about yourself</p>
+  <p>I’m <strong>Junran (Steve) Wang</strong>, an electrical engineering student at Harvey Mudd College (class of 2028). I usually build embedded systems and autonomous vehicles; this project started with my grandmother’s stories.</p>
   <p class="links">
-    <span class="ask">[ASK ME] links: GitHub, LinkedIn, email — and whether the app repo is public</span>
+    <a href="https://junranwang.com">junranwang.com</a>
+    <a href="https://www.linkedin.com/in/jr-wang/">LinkedIn</a>
+    <a href="mailto:stevewang@g.hmc.edu">stevewang@g.hmc.edu</a>
   </p>
 </section>
 

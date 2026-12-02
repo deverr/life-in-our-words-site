@@ -105,7 +105,10 @@
   <ol class="timeline">
     <li>
       <p class="when">25 October</p>
-      <p>A paper sketch of the three screens. <span class="ask">[ASK ME] photo of the sketch, saved as images/sketch.webp</span></p>
+      <p>A paper sketch of two screens: talk, transcribe, then see the story as paragraphs to edit with AI.</p>
+      <figure class="wide">
+        <img src="images/sketch.webp" width="1400" height="1004" loading="lazy" alt="Pen sketch of two phone screens. The first has a text box, a round Talk button, a Transcribe button and a Next button. An arrow leads to the second, which lists Story 1, Paragraph 1, Paragraph 2 and an Edit with AI button.">
+      </figure>
     </li>
     <li>
       <p class="when">October</p>
@@ -188,8 +191,8 @@
   <dl class="stack">
     <dt>App</dt><dd>FastAPI and SQLModel, plain HTML, CSS and JavaScript with no build step, Postgres, Docker on Railway</dd>
     <dt>New API</dt><dd>Deepgram speech-to-text (Nova-3, with speaker labels), called from the server</dd>
-    <dt>Language model</dt><dd><span class="ask">[ASK ME] which model the live app uses</span></dd>
-    <dt>Pictures</dt><dd>Seedream 5.5 on Volcengine Ark; books typeset with XeLaTeX</dd>
+    <dt>Language model</dt><dd>DeepSeek V4.1, through its Anthropic-compatible API</dd>
+    <dt>Pictures</dt><dd>Seedream 5 on Volcengine Ark; books typeset with XeLaTeX</dd>
   </dl>
   <p>I built it with Claude Code as my coding partner, one slice per branch, through 32 merged pull requests and 242 automated tests that never call a live service. A rule file kept the agent honest. One of its first lines:</p>
   <blockquote class="rule"><p>Never call Deepgram or an LLM on page load, on a timer, or on silence. One user action, one call.</p></blockquote>

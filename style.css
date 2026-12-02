@@ -208,3 +208,11 @@ footer {
   main { position: relative; }
   .num { position: absolute; left: -3.25rem; top: 1.95rem; margin: 0; }
 }
+
+/* a storyteller's own words */
+.voice { margin: 2rem 0 1rem; padding-left: 1.25rem; border-left: 2px solid var(--ink); }
+.voice blockquote { margin: 0; padding: 0; border: 0; }
+.voice blockquote p { font: 400 1.3rem/1.75 var(--cjk); letter-spacing: 0.02em; }
+.translation { font-style: italic; color: var(--muted); margin: 0.6rem 0 0.4rem; }
+.voice figcaption { margin: 0; font-size: 0.9rem; }
+.voice figcaption::before { content: "— "; }

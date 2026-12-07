@@ -216,3 +216,6 @@ footer {
 .translation { font-style: italic; color: var(--muted); margin: 0.6rem 0 0.4rem; }
 .voice figcaption { margin: 0; font-size: 0.9rem; }
 .voice figcaption::before { content: "— "; }
+
+figure.sign { max-width: 26rem; }
+figure.sign img { border: 1px solid var(--line); border-radius: 6px; }

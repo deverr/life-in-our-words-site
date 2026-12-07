@@ -222,3 +222,4 @@ figure.sign img { border: 1px solid var(--line); border-radius: 6px; }
 figure.phone { max-width: 20rem; }
 figure.phone img { border: 1px solid var(--line); border-radius: 6px; }
 .video.vertical { aspect-ratio: 9 / 16; max-width: 22rem; margin-inline: auto; }
+.byline { font: 500 1rem/1.4 var(--sans); color: var(--muted); margin: -1rem 0 1.75rem; }

@@ -22,6 +22,7 @@
     <span class="seal" aria-hidden="true"><span>人生</span><span>之书</span></span>
   </div>
   <p class="pitch">A grandparent tells a memory in their own language, the family checks the words, and the storyteller approves every page of the book that comes out.</p>
+  <p class="byline">By Steve Wang · E190BO, Harvey Mudd College</p>
   <p class="actions">
     <a class="button" href="https://life-in-our-words-production.up.railway.app">Open the app</a>
     <a class="quiet" href="#video">Watch the demo</a>
@@ -146,33 +147,13 @@
     </li>
     <li>
       <p class="when">7 December</p>
-      <p>The computer version looked bare, because it was the phone layout stretched wider. Now a wide screen shows the steps beside the task, and the first screen explains the app with a real page from the sample book. The phone keeps one column. Other changes: the title always leads home, you can sign in or register from the home page (a public demo/demo account is there to try), and colour, text size and language are in one “Aa” menu.</p>
-      <figure class="wide">
-        <img src="images/process-desktop-phone-dec7.webp" width="1400" height="654" loading="lazy" alt="The home page on a computer and on a phone. On the computer, a short explanation with four numbered steps and a sample book spread sits beside a card asking whose life the book is about. On the phone, the same question fills one column. Both headers have Sign in and an Aa menu.">
-      </figure>
-    </li>
-    <li>
-      <p class="when">Later on 7 December</p>
-      <p>The first screen still felt plain, and it jumped straight into questions. Now a new visitor signs in first, next to four paintings the app made with its own image pipeline from scenes I wrote: making dumplings, an old house, a photo album, a walk by the river. There is still a link to try it as a guest. I tried the short prompt first, but the paintings came out too literal, so I redrew them with the medium prompt, which keeps more empty space.</p>
-      <p>Picture generation kept failing for me in the live app. I guessed that the English prompt was tripping Volcengine’s content filter, so I switched every image prompt to Chinese, made the short prompt the default, and had the guided flow wait for the picture in the background instead of in one long request. In a test the old English prompt also worked, so the filter was not proven to be the cause. The new path took 39 seconds from click to painting.</p>
+      <p>A day of polish after trying the app on my own phone and laptop.</p>
+      <p><strong>Computer layout.</strong> A wide screen now shows the steps beside the task instead of a stretched phone page. Sign-in is on the home page, and colour, text size and language share one “Aa” menu.</p>
+      <p><strong>Welcome screen.</strong> New visitors sign in first, beside four paintings the app made with its own image pipeline. A guest link is still there.</p>
+      <p><strong>Pictures that finish.</strong> Image prompts are in Chinese and the painting runs in the background, so a slow picture no longer breaks the request. A timed test chose the medium prompt (about 70 seconds a picture), and the progress bar says how long is left.</p>
+      <p><strong>Shelf and video.</strong> Each book on the shelf shows its own cover. A script recorded the new demo video on the live app, with synthetic voices and a fictional story.</p>
       <figure class="wide">
         <img src="images/process-welcome-dec7.webp" width="1400" height="653" loading="lazy" alt="The new welcome screen on a computer and on a phone. On the computer, a sign-in card with the line Record an older relative's memories and turn them into a book sits beside four quiet abstract paintings on an ivory ground: two figures making dumplings under a window, an old house behind a tree, people looking at a large open album by a lamp, and two figures walking by a river. On the phone, the dumpling painting sits above the sign-in form.">
-      </figure>
-    </li>
-    <li>
-      <p class="when">7 December, evening</p>
-      <p>I timed the two prompt lengths on three new scenes, one after another, using the same reference picture for both. Repainting took 62 seconds on average with the short prompt and 53 with the medium one, and the same request could take anywhere from 30 seconds to 100, depending on how busy the service was. So the short prompt saved no time, and I made medium the default because its pictures look better.</p>
-      <p>A whole picture takes about 70 seconds, which feels endless with nothing on screen, so the progress bar now says roughly how many seconds are left, and says so when it is taking longer than usual.</p>
-      <figure>
-        <img src="images/process-estimate-dec7.webp" width="750" height="200" loading="lazy" alt="A progress bar on a phone under the Chinese word for Painting, with a line in Chinese saying about 68 seconds left.">
-      </figure>
-    </li>
-    <li>
-      <p class="when">7 December, night</p>
-      <p>On my own phone the home page still looked bare. The welcome paintings only appear before you have a book, and once you have one you got a plain column of buttons. Now each book on the shelf is a card with its own cover: the painting chosen as its cover, else its first approved one. A book with no paintings yet shows the first letter of its title instead of borrowing someone else’s picture. Phones also get one painting at the top.</p>
-      <p>I also made a new demo video without filming it by hand. A script drives the live app on a phone-sized browser: it signs up, starts a book for a fictional grandmother, Rose, and plays her story into the microphone. The live app transcribes it, drafts the chapter, paints the kitchen and typesets the book. Rose’s voice and the narration are synthetic (Deepgram), and the long waits are cut, including about two and a half minutes for the painting.</p>
-      <figure class="phone">
-        <img src="images/process-shelf-dec7.webp" width="780" height="1450" loading="lazy" alt="The My memoirs page on a phone. A painting of a family looking at an open album by a lamp sits at the top. Below it are two book cards: Rose, Life in Our Words, with a large letter R because it has no chapters yet; and the fictional sample My Factory, My Hong Kong, with a small painting of people sitting on stairs as its cover and three chapters. A button under them says Start a new memoir.">
       </figure>
     </li>
     <li>

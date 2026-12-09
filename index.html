@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Life in Our Words · 人生之书</title>
+<title>Life in Our Words</title>
 <meta name="description" content="A grandparent tells a memory in their own language; the family checks the words; the storyteller approves every page of the book that comes out.">
-<meta property="og:title" content="Life in Our Words · 人生之书">
+<meta property="og:title" content="Life in Our Words">
 <meta property="og:description" content="Spoken family memories, turned into a book the storyteller approves page by page.">
 <meta property="og:image" content="images/book-page.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -21,7 +21,7 @@
     <h1>Life in Our Words</h1>
     <span class="seal" aria-hidden="true"><span>人生</span><span>之书</span></span>
   </div>
-  <p class="pitch">A grandparent tells a memory in their own language, the family checks the words, and the storyteller approves every page of the book that comes out.</p>
+  <p class="pitch">An AI-powered memoir app for people who want to turn their stories into a digital book. You talk, AI writes and paints, you approve.</p>
   <p class="byline">By Steve Wang · E190BO, Harvey Mudd College</p>
   <p class="actions">
     <a class="button" href="https://life-in-our-words-production.up.railway.app">Open the app</a>
@@ -224,19 +224,19 @@
     <dt>App</dt><dd>FastAPI and SQLModel, plain HTML, CSS and JavaScript with no build step, Postgres, Docker on Railway</dd>
     <dt>New API</dt><dd>Deepgram speech-to-text (Nova-3, with speaker labels), called from the server</dd>
     <dt>Language model</dt><dd>DeepSeek V4.1, through its Anthropic-compatible API</dd>
-    <dt>Pictures</dt><dd>Seedream 5.5 on Volcengine Ark; books typeset with XeLaTeX</dd>
+    <dt>Pictures</dt><dd>Seedream 5.5 and 5.0 Flash on Volcengine Ark; books typeset with XeLaTeX</dd>
   </dl>
-  <p>I built it with Claude Code as my coding partner, one slice per branch, through 32 merged pull requests and 242 automated tests that never call a live service. A rule file kept the agent honest. One of its first lines:</p>
+  <p>I built it with Claude Code and Codex as my coding partner, one slice per branch, through over 60 merged pull requests and 242 automated tests that never call a live service. A rule file kept the agent honest. One of its first lines:</p>
   <blockquote class="rule"><p>Never call Deepgram or an LLM on page load, on a timer, or on silence. One user action, one call.</p></blockquote>
 </section>
 
 <section aria-labelledby="about-h">
   <h2 id="about-h"><span class="num" aria-hidden="true">五</span>About me</h2>
-  <p>I’m <strong>Junran (Steve) Wang</strong>, an electrical engineering student at Harvey Mudd College (class of 2028). I usually build embedded systems and autonomous vehicles; this project started with my grandmother’s stories.</p>
+  <p>I’m <strong>Steve Wang</strong>, an engineering major student at Harvey Mudd College (class of 2028). I'm interested in build embedded systems and autonomous vehicles; this project started with my grandmother’s stories.</p>
   <p class="links">
     <a href="https://junranwang.com">junranwang.com</a>
     <a href="https://www.linkedin.com/in/jr-wang/">LinkedIn</a>
-    <a href="mailto:stevewang@g.hmc.edu">stevewang@g.hmc.edu</a>
+    <a href="mailto:stevewang@g.hmc.edu">stevewang@hmc.edu</a>
   </p>
 </section>
 

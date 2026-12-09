@@ -127,10 +127,6 @@
       <p>My mother tried an early version that had no pictures at all. She asked for them, and sent me Xiaohongshu posts of quiet abstract illustrations made with AI. I read through a lot of image skills and settled on two passes: first a realistic reference scene, then the same scene redrawn as a simple abstract ink painting. It looks like a book illustration, and it avoids the uncanny valley: a picture that looks real but gets the room or the faces wrong would feel wrong to the person who was there.</p>
     </li>
     <li>
-      <p class="when">Late October</p>
-      <p>My mother and a few Harvey Mudd classmates found the screens cluttered and hard to follow, and wanted more help laying out the book. So I cut each screen down to one task, and added book layouts that place the paintings for you.</p>
-    </li>
-    <li>
       <p class="when">1 November</p>
       <p>A polished, gallery-style redesign. The translucent navigation, blue buttons and slogan headline made it read like a generated app rather than a tool for a grandmother, so I stripped them out.</p>
       <figure class="wide">
@@ -138,23 +134,36 @@
       </figure>
     </li>
     <li>
-      <p class="when">Late November</p>
+      <p class="when">16–18 November</p>
+      <p>My mother, and then a few Harvey Mudd classmates at the Design Review, found the screens cluttered and hard to follow, and wanted more help laying out the book. So I cut each screen down to one task, and added book layouts that place the paintings for you.</p>
+    </li>
+    <li>
+      <p class="when">18 November</p>
       <p>The version that shipped, shown above: a plain tool in four numbered steps, with the book look kept for the story itself and red used only for the storyteller’s approval.</p>
     </li>
     <li>
-      <p class="when">2–7 December</p>
-      <p>Feedback from my pod and from my grandmother. Classmates wanted a dark mode and larger text, the current step written out in words, and a way to type a memory instead of recording it. My grandmother forgets where to open the app, and keeps her thoughts in Voice Memos. So the app can now be added to the home screen, and the family can import a voice memo. Nothing in an imported memo is transcribed or used until she says yes.</p>
+      <p class="when">16 November – 7 December</p>
+      <p>Feedback from my grandmother (16 November) and my pod (2 December). Classmates wanted a dark mode and larger text, the current step written out in words, and a way to type a memory instead of recording it. My grandmother forgets where to open the app, and keeps her thoughts in Voice Memos. So the app can now be added to the home screen, and the family can import a voice memo. Nothing in an imported memo is transcribed or used until she says yes.</p>
     </li>
     <li>
       <p class="when">7 December</p>
       <p>A day of polish after trying the app on my own phone and laptop.</p>
       <p><strong>Computer layout.</strong> A wide screen now shows the steps beside the task instead of a stretched phone page. Sign-in is on the home page, and colour, text size and language share one “Aa” menu.</p>
       <p><strong>Welcome screen.</strong> New visitors sign in first, beside four paintings the app made with its own image pipeline. A guest link is still there.</p>
-      <p><strong>Pictures that finish.</strong> Image prompts are in Chinese and the painting runs in the background, so a slow picture no longer breaks the request. A timed test chose the medium prompt (about 70 seconds a picture), and the progress bar says how long is left.</p>
+      <p><strong>Pictures that finish.</strong> Image prompts are in Chinese and the painting runs in the background, so a slow picture no longer breaks the request. I timed the prompts and picked the medium one, and the progress bar shows how long is left.</p>
       <p><strong>Shelf and video.</strong> Each book on the shelf shows its own cover. A script recorded the new demo video on the live app, with synthetic voices and a fictional story.</p>
       <figure class="wide">
         <img src="images/process-welcome-dec7.webp" width="1400" height="653" loading="lazy" alt="The new welcome screen on a computer and on a phone. On the computer, a sign-in card with the line Record an older relative's memories and turn them into a book sits beside four quiet abstract paintings on an ivory ground: two figures making dumplings under a window, an old house behind a tree, people looking at a large open album by a lamp, and two figures walking by a river. On the phone, the dumpling painting sits above the sign-in form.">
+        <figcaption>Taken in demo mode. The live app has no demo banner or shared account.</figcaption>
       </figure>
+    </li>
+    <li>
+      <p class="when">7–9 December</p>
+      <p>Demo Day practice. Ishita, William and Prof. Tsai tried the app and wrote feedback cards. Adding a photo got stuck, and pictures were slow or never showed up.</p>
+      <p><strong>Photos and fewer taps.</strong> Big iPhone photos are now made smaller before upload. You can say the picture description out loud, and the app suggests a scene from the story to start with. One tap saves and transcribes a recording, and the button you pick turns blue.</p>
+      <p><strong>Pictures that show up.</strong> A painting now appears even if the phone went to sleep or the page reloaded. The old painting stays until the new one is saved. The upload that kept timing out now sends a smaller file.</p>
+      <p><strong>Low, medium or high.</strong> You pick how detailed a picture should be. I timed nine pictures: low took about 90 seconds, medium 80 to 85, high about 105. Low wasn’t really faster, so medium stays the default. The three test paintings became a second short sample book.</p>
+      <p><strong>Nothing lost.</strong> A recording you haven’t saved yet is still there after a reload or a locked screen.</p>
     </li>
     <li>
       <p class="when">Demo Day</p>
@@ -226,17 +235,17 @@
     <dt>Language model</dt><dd>DeepSeek V4.1, through its Anthropic-compatible API</dd>
     <dt>Pictures</dt><dd>Seedream 5.5 and 5.0 Flash on Volcengine Ark; books typeset with XeLaTeX</dd>
   </dl>
-  <p>I built it with Claude Code and Codex as my coding partner, one slice per branch, through over 60 merged pull requests and 242 automated tests that never call a live service. A rule file kept the agent honest. One of its first lines:</p>
+  <p>I built it with Claude Code and Codex as my coding partners, one slice per branch, through over 60 merged pull requests and about 390 automated tests that never call a live service. A rule file kept the agent honest. One of its first lines:</p>
   <blockquote class="rule"><p>Never call Deepgram or an LLM on page load, on a timer, or on silence. One user action, one call.</p></blockquote>
 </section>
 
 <section aria-labelledby="about-h">
   <h2 id="about-h"><span class="num" aria-hidden="true">五</span>About me</h2>
-  <p>I’m <strong>Steve Wang</strong>, an engineering major student at Harvey Mudd College (class of 2028). I'm interested in build embedded systems and autonomous vehicles; this project started with my grandmother’s stories.</p>
+  <p>I’m <strong>Steve Wang</strong>, an engineering major at Harvey Mudd College (class of 2028). I'm interested in building embedded systems and autonomous vehicles; this project started with my grandmother’s stories.</p>
   <p class="links">
     <a href="https://junranwang.com">junranwang.com</a>
     <a href="https://www.linkedin.com/in/jr-wang/">LinkedIn</a>
-    <a href="mailto:stevewang@g.hmc.edu">stevewang@hmc.edu</a>
+    <a href="mailto:stevewang@hmc.edu">stevewang@hmc.edu</a>
   </p>
 </section>
 

@@ -150,20 +150,20 @@
       <p>A day of polish after trying the app on my own phone and laptop.</p>
       <p><strong>Computer layout.</strong> A wide screen now shows the steps beside the task instead of a stretched phone page. Sign-in is on the home page, and colour, text size and language share one “Aa” menu.</p>
       <p><strong>Welcome screen.</strong> New visitors sign in first, beside four paintings the app made with its own image pipeline. A guest link is still there.</p>
-      <p><strong>Pictures that finish.</strong> Image prompts are in Chinese and the painting runs in the background, so a slow picture no longer breaks the request. A timed test chose the medium prompt, and the progress bar says how long is left.</p>
+      <p><strong>Pictures that finish.</strong> Image prompts are in Chinese and the painting runs in the background, so a slow picture no longer breaks the request. I timed the prompts and picked the medium one, and the progress bar shows how long is left.</p>
       <p><strong>Shelf and video.</strong> Each book on the shelf shows its own cover. A script recorded the new demo video on the live app, with synthetic voices and a fictional story.</p>
       <figure class="wide">
         <img src="images/process-welcome-dec7.webp" width="1400" height="653" loading="lazy" alt="The new welcome screen on a computer and on a phone. On the computer, a sign-in card with the line Record an older relative's memories and turn them into a book sits beside four quiet abstract paintings on an ivory ground: two figures making dumplings under a window, an old house behind a tree, people looking at a large open album by a lamp, and two figures walking by a river. On the phone, the dumpling painting sits above the sign-in form.">
-        <figcaption>Shown in demo mode; the live app has no demo banner or public account.</figcaption>
+        <figcaption>Taken in demo mode. The live app has no demo banner or shared account.</figcaption>
       </figure>
     </li>
     <li>
       <p class="when">7–9 December</p>
-      <p>Demo Day practice. Ishita, William and Prof. Tsai tried the app and filled in feedback cards. Adding a photo got stuck, and the picture was slow or never came.</p>
-      <p><strong>Photos and fewer taps.</strong> A large iPhone photo is now shrunk before upload. The picture description can be spoken, and starts from a scene picked from what was told. One press saves a recording and transcribes it, and the chosen button turns blue.</p>
-      <p><strong>Pictures that arrive.</strong> A painting now shows up after the phone sleeps or the page reloads, the old painting stays until the new one is saved, and the upload that timed out on the server sends a smaller copy.</p>
-      <p><strong>Low, medium or high.</strong> You choose how detailed a picture should be. In a timed test of nine pictures, low took about 90 seconds, medium 80 to 85 and high about 105, so medium stays the default. The test’s three paintings became a second short sample book.</p>
-      <p><strong>Nothing lost.</strong> A recording that has not been saved yet survives a reload or a locked screen.</p>
+      <p>Demo Day practice. Ishita, William and Prof. Tsai tried the app and wrote feedback cards. Adding a photo got stuck, and pictures were slow or never showed up.</p>
+      <p><strong>Photos and fewer taps.</strong> Big iPhone photos are now made smaller before upload. You can say the picture description out loud, and the app suggests a scene from the story to start with. One tap saves and transcribes a recording, and the button you pick turns blue.</p>
+      <p><strong>Pictures that show up.</strong> A painting now appears even if the phone went to sleep or the page reloaded. The old painting stays until the new one is saved. The upload that kept timing out now sends a smaller file.</p>
+      <p><strong>Low, medium or high.</strong> You pick how detailed a picture should be. I timed nine pictures: low took about 90 seconds, medium 80 to 85, high about 105. Low wasn’t really faster, so medium stays the default. The three test paintings became a second short sample book.</p>
+      <p><strong>Nothing lost.</strong> A recording you haven’t saved yet is still there after a reload or a locked screen.</p>
     </li>
     <li>
       <p class="when">Demo Day</p>
@@ -235,7 +235,7 @@
     <dt>Language model</dt><dd>DeepSeek V4.1, through its Anthropic-compatible API</dd>
     <dt>Pictures</dt><dd>Seedream 5.5 and 5.0 Flash on Volcengine Ark; books typeset with XeLaTeX</dd>
   </dl>
-  <p>I built it with Claude Code and Codex as my coding partner, one slice per branch, through over 60 merged pull requests and about 390 automated tests that never call a live service. A rule file kept the agent honest. One of its first lines:</p>
+  <p>I built it with Claude Code and Codex as my coding partners, one slice per branch, through over 60 merged pull requests and about 390 automated tests that never call a live service. A rule file kept the agent honest. One of its first lines:</p>
   <blockquote class="rule"><p>Never call Deepgram or an LLM on page load, on a timer, or on silence. One user action, one call.</p></blockquote>
 </section>
 
